@@ -1,0 +1,37 @@
+{
+  "name": "mini-ui",
+  "version": "1.0.0",
+  "bin": {
+    "mini-ui": "./dist/cli.js"
+  },
+  "description": "mini-ui is component lib i created to reuse everyday components like shadcn",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsup src/cli.ts --format esm,cjs --dts",
+    "dev": "ts-node src/cli.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hanzalakhan010/mini-ui.git"
+  },
+  "keywords": [
+    "mini-ui",
+    "components"
+  ],
+  "author": "Hanzala Khan",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/hanzalakhan010/mini-ui/issues"
+  },
+  "type": "module",
+  "homepage": "https://github.com/hanzalakhan010/mini-ui#readme",
+  "dependencies": {
+    "commander": "^14.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "ts-node": "^10.9.2",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.2"
+  }
+}
